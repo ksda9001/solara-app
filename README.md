@@ -4,6 +4,14 @@
 
 Solara 的 Android 客户端原型，使用 Kotlin 与 Jetpack Compose 构建原生容器，并在 WebView 中加载网页播放器。相关网页项目：[Solara](https://github.com/ksda9001/Solara)。
 
+## 首次在 Android Studio 中体验
+
+1. 打开仓库根目录，在 Android Studio 中等待 Gradle Sync；按下文准备 SDK、JDK 与至少 API 24 的测试设备。
+2. 选择自己控制的 Android 模拟器或测试手机，选择 app 配置并点击 Run；仅安装调试版本，不需要发布签名。
+3. 预期出现一个包含网页的 Android 界面，返回键处理网页历史，网页全屏内容通过 WebView 处理。实际网页是否可用取决于 MainActivity.kt 内配置的目标站点和网络环境。
+
+若构建成功但界面空白，区分网络不可达、页面服务不可用、配置地址问题和加载错误。**不要通过关闭或继续绕过证书错误来排障**；当前历史原型的宽松 TLS 处理应在正式发布前收紧。未执行构建、安装或访问目标站点。
+
 ## 当前实现
 
 - Compose 界面与 WebView 集成。

@@ -4,6 +4,14 @@
 
 An Android client prototype for Solara. It uses Kotlin and Jetpack Compose as a native container and loads the web player inside a WebView. Related web project: [Solara](https://github.com/ksda9001/Solara).
 
+## First Android Studio walkthrough
+
+1. Open the repository root in Android Studio and wait for Gradle Sync. Prepare the SDK/JDK below and a test device with at least API 24.
+2. Choose an Android emulator or test phone you control, select the app run configuration, and click Run. This installs a debug build, not a signed production release.
+3. Expect an Android UI containing a web page, with back navigation handling website history and full-screen content managed by WebView. Actual website availability depends on the target already configured in MainActivity.kt and the network environment.
+
+If the build succeeds but the page is blank, distinguish network unavailability, website outage, target configuration and load error. **Never disable or bypass certificate validation to troubleshoot.** Historical permissive TLS handling needs tightening before release. No build, installation, or target-site request was performed.
+
 ## Implemented behavior
 
 - Compose UI integrated with an Android WebView.
